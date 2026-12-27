@@ -1,0 +1,67 @@
+
+E-COMMERCE BUSINESS INTELLIGENCE PROJECT
+FINAL BUSINESS RECOMMENDATIONS REPORT
+
+1. TOP PERFORMING BUSINESS AREAS
+
+Top Revenue Generating State: SP
+Top Revenue Generating City: sao paulo
+Top Product Category: health_beauty
+
+2. LOW PERFORMING BUSINESS AREAS
+
+Identify low-revenue states and categories.
+Improve regional marketing and product strategies.
+
+3. REVENUE GROWTH OPPORTUNITIES
+
+Best Revenue Month: 2017-11
+Lowest Revenue Month: 2016-12
+
+Recommendation:
+Plan targeted promotional campaigns during lower-revenue periods.
+
+4. CUSTOMER RETENTION
+
+Repeat Customers: 0
+One-Time Customers: 96478
+Repeat Customer Percentage: 0.00%
+
+Recommendation:
+Introduce loyalty programs, personalized offers and repeat-purchase discounts.
+
+5. DELIVERY IMPROVEMENT
+
+State with Highest Average Delivery Delay: AL
+
+Recommendation:
+Improve logistics planning and monitor delivery performance by region.
+
+6. PRODUCT AND CATEGORY STRATEGY
+
+Recommendation:
+Promote high-performing categories and review pricing, demand and quality
+for low-performing categories.
+
+7. PAYMENT STRATEGY
+
+Top Payment Method by Payment Value: credit_card
+
+Recommendation:
+Maintain a smooth payment process and support multiple payment options.
+
+8. FINAL BUSINESS RECOMMENDATIONS
+
+- Focus on high-performing states and cities.
+- Improve marketing in low-performing regions.
+- Promote high-revenue product categories.
+- Increase repeat customer purchases.
+- Improve delivery performance.
+- Maintain convenient payment options.
+- Monitor business KPIs regularly.
+
+PROJECT CONCLUSION
+
+The analysis provides data-driven insights to support better business
+decisions, improve customer experience and identify revenue growth
+opportunities.

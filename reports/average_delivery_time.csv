@@ -1,0 +1,6 @@
+index,order_id,actual_delivery_days,estimated_delivery_days
+total_orders,96470.0,,
+average_delivery_days,,12.558217098051976,
+minimum_delivery_days,,0.5334143518518518,
+maximum_delivery_days,,209.6286111111111,
+average_estimated_days,,,23.736342826905506

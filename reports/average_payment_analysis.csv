@@ -1,0 +1,5 @@
+payment_type,average_payment_value,minimum_payment,maximum_payment
+boleto,144.33497889635768,11.62,7274.88
+credit_card,162.2435159413295,0.01,13664.08
+debit_card,140.2564737550471,13.38,4445.5
+voucher,62.44551064991808,0.0,1839.05
