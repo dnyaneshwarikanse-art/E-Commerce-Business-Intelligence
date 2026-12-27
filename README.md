@@ -49,7 +49,7 @@ An interactive Power BI dashboard was developed to analyze:
 - Monthly Revenue Trends
 - Category-wise and Regional Sales
 - Payment Performance
-- Customer Reviews
+- Customer Reviews.
   
  ### Dashboard Preview
 ![Power BI Dashboard](PowerBI_Dashboard/PowerBI_Dashboard.png)
