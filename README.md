@@ -50,6 +50,9 @@ An interactive Power BI dashboard was developed to analyze:
 - Category-wise and Regional Sales
 - Payment Performance
 - Customer Reviews
+  
+ ### Dashboard Preview
+![Power BI Dashboard](PowerBI_Dashboard/PowerBI_Dashboard.png)
 
 ## Key Outcomes
 - Identified important sales and revenue trends.
